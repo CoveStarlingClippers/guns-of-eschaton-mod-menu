@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://covestarlingclippers.github.io/guns-of-eschaton-mod-menu/sitemap.xml
